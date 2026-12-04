@@ -15,8 +15,8 @@ L’application Power BI donne un état des lieux de la performance énergétiqu
 ## Liens du projet
 
 * **Rapport Power BI en ligne** : \[lien app.powerbi.com à insérer]
-* **Maquette Figma / Canva** : \[lien de partage à insérer]
-* **Vidéo de démonstration** (YouTube, privée) : \[lien à insérer]
+* **Maquette Canva** : \[lien de partage à insérer]
+* **Vidéo de démonstration** (YouTube, privée) : https://youtu.be/eZY-JdVIXhk
 
 ## Contenu du dépôt
 
