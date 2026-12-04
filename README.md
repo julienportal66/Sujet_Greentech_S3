@@ -23,8 +23,8 @@ L’application Power BI donne un état des lieux de la performance énergétiqu
 |Fichier|Description|
 |-|-|
 |`PowerBI-Projet.pbix`|Fichier source du rapport (Power BI Desktop)|
-|`Documentation\_Technique.pdf`|Pour les développeurs : sources, Power Query, modèle de données, mesures DAX, sécurité RLS, analyse de performance|
-|`Documentation\_Fonctionnelle.pdf`|Pour les utilisateurs : navigation, filtres, rôles et lecture de chaque page|
+|`Documentation_Technique.pdf`|Pour les développeurs : sources, Power Query, modèle de données, mesures DAX, sécurité RLS, analyse de performance|
+|`Documentation_Fonctionnelle.pdf`|Pour les utilisateurs : navigation, filtres, rôles et lecture de chaque page|
 |`README.md`|Ce fichier|
 
 ## Ce que contient le rapport
